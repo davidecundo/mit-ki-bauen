@@ -6,6 +6,9 @@ updates:
       interval: monthly
     open-pull-requests-limit: 5
     groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
       actions-minor-patch:
         update-types:
           - minor
