@@ -20,6 +20,7 @@ Wichtig ist der fünfte Punkt: Was eine Maschine prüfen kann, soll eine Maschin
 
 | Datei | Wofür |
 |---|---|
+| [`templates/brain/`](templates/brain/) | Gedächtnis für deine KI: `AGENTS.md`, `me.md`, `voice.md`, `facts.md`, `decisions.md` zum Kopieren |
 | [`templates/AGENTS.md`](templates/AGENTS.md) | Arbeitsregeln, die jeder Agent vor der ersten Änderung liest |
 | [`templates/GUARDRAILS.md`](templates/GUARDRAILS.md) | Harte Grenzen: was ein Agent nie tut |
 | [`templates/FREIGABE-REGELN.md`](templates/FREIGABE-REGELN.md) | Wer was freigibt, und wie ein OK aussieht |
